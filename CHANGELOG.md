@@ -1,5 +1,14 @@
 # 변경 내역
 
+## 2026-11-22 — 주간 업데이트 (변경 2건)
+**값 변경**
+- **ISPSD 2027** — 논문 마감 12/16의 시간대를 공식 사이트 표기 "UTC−0600"에 맞춰 정정: `2026-12-16T15:59:00Z`(타이베이 가정) → **`2026-12-17T05:59:00Z`**(12/16 23:59 UTC-6, 시각 미표기라 `timeUnknown`). 출처: https://www.ispsd2027.com
+- **AICAS 2027** — 논문 마감 신규 추가: **2027-04-13**(시각·시간대 미표기, 중국 표준시 23:59 가정 → `2027-04-13T15:59:00Z`, `timeUnknown`). 채택 통보 2027-06-13, 최종본 2027-07-23. 출처: https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and , https://easychair.org/cfp/AICAS2027
+
+**참고 (데이터 변경 없음)**
+- IEDM 2027, IRPS 2027/2028, VLSI 2027, KCS 2027, QIP 2027, IMW 2027, E-MRS 2027, APS GPS 2027, EDTM 2027은 공식 페이지와 일치(lastChecked 갱신).
+- CLEO(공식 페이지 내용 추출 실패; 2차 검색에서 마감 11/23 언급되나 미확인), SEMICON Korea·MRS Spring(403), ICOS(403), KPS 2027, SSDM/DRC/SPIE 2027은 새 공식 정보 없음 — 기존 값 유지.
+
 ## 2026-11-15 — 주간 업데이트 (변경 2건)
 **값 변경**
 - **KCS 2027** — 초록 마감 2026-10-23 → **2026-11-06**로 연장(공식 페이지 "초록 접수 연장 마감"; 시각 미표기라 KST 23:59 가정, `timeUnknown`). 출처: https://www.kcsconference.org/2027/

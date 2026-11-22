@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2026-11-15",
-  "updatedAt": "2026-11-15T12:00:00+09:00",
+  "version": "2026-11-22",
+  "updatedAt": "2026-11-22T12:00:00+09:00",
   "categories": [
     {
       "id": "DEV",
@@ -128,7 +128,7 @@
           "url": "https://ieee-iedm.org/about/future-conferences/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "isscc2027",
@@ -205,7 +205,7 @@
           "url": "https://www.vlsisymposium.org/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "irps2027",
@@ -252,7 +252,7 @@
           "url": "https://www.irps.org/future-conferences-3"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "irps2028",
@@ -283,7 +283,7 @@
           "url": "https://www.irps.org/future-conferences-3"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "edtm2027",
@@ -326,7 +326,7 @@
           "url": "https://attend.ieee.org/edtm-2027"
         }
       ],
-      "lastChecked": "2026-11-01"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "ispsd2027",
@@ -349,12 +349,12 @@
       "deadlines": [
         {
           "type": "paper",
-          "at": "2026-12-16T15:59:00Z",
-          "tz": "Taipei",
+          "at": "2026-12-17T05:59:00Z",
+          "tz": "UTC-6",
           "timeUnknown": true
         }
       ],
-      "pendingNote": "논문 마감(12/16)·채택 통보(2027-01-29)는 공식 사이트 확인 (시간대 미표기, 타이베이 시간 가정). 개최일·장소는 2차 출처(semihub.io) 기준.",
+      "pendingNote": "논문 마감 12/16 23:59 (UTC-6, 공식 사이트 표기; 시각 미표기라 23:59 가정)·채택 통보(2027-02-02)는 공식 사이트 확인 (2026-11-22: 기존 타이베이 시간 가정에서 UTC-6으로 정정). 개최일·장소는 2차 출처(semihub.io) 기준.",
       "description": "전력 반도체 소자·IC 심포지엄.",
       "descriptionEn": "Power semiconductor devices and ICs.",
       "verified": "primary",
@@ -368,7 +368,7 @@
           "url": "https://semihub.io/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "spieal2027",
@@ -444,7 +444,7 @@
           "url": "https://semihub.io/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "icos2027",
@@ -670,7 +670,7 @@
           "url": "https://www.european-mrs.com/node/3852"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "nanokorea2027",
@@ -742,7 +742,7 @@
           "url": "https://summit.aps.org/about"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "kpsfall2026",
@@ -896,7 +896,7 @@
           "url": "https://qipconference.org/2027/call/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "aicas2027",
@@ -917,8 +917,15 @@
       "lat": 30.2741,
       "lng": 120.1551,
       "website": "https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and",
-      "deadlines": [],
-      "pendingNote": "논문 마감 미발표. APCCAS와 공동 개최.",
+      "deadlines": [
+        {
+          "type": "paper",
+          "at": "2027-04-13T15:59:00Z",
+          "tz": "China (CST) 23:59 가정",
+          "timeUnknown": true
+        }
+      ],
+      "pendingNote": "논문 마감 2027-04-13 (공식 페이지·EasyChair 확인; 시각·시간대 미표기, 중국 표준시 23:59 가정). 채택 통보 2027-06-13, 최종본 2027-07-23. APCCAS와 공동 개최.",
       "description": "AI 회로·시스템(가속기, 뉴로모픽 하드웨어 등) 학회.",
       "descriptionEn": "AI circuits and systems.",
       "verified": "primary",
@@ -928,7 +935,7 @@
           "url": "https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and"
         }
       ],
-      "lastChecked": "2026-10-26"
+      "lastChecked": "2026-11-22"
     },
     {
       "id": "cleo2027",
@@ -1127,7 +1134,7 @@
           "url": "https://ewh.ieee.org/soc/eds/imw/"
         }
       ],
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-22"
     }
   ]
 }
