@@ -1,5 +1,17 @@
 # 변경 내역
 
+## 2026-12-06 — 주간 업데이트 (변경 2건)
+**새 회차**
+- **SSDM 2027** — 신규 추가: 2027-09-07~10, Grand Cube Osaka(일본). 논문 마감은 CFP PDF에서 확인하지 못해 미기재. 출처: https://ssdm.jp/ , https://ssdm.jp/docs/SSDM2027_CFP.pdf
+
+**값 변경**
+- **SPIE AL 2027** — 개최일(2027-02-21~25, San Jose)을 공식 페이지에서 확인해 verified를 primary로 변경. 초록 마감은 여전히 미발표. 출처: https://www.spie.org/conferences-and-exhibitions/advanced-lithography-and-patterning
+
+**참고 (데이터 변경 없음)**
+- ISSCC 2027 공식 사이트에 Late Breaking News 마감 2026-12-01 표기가 있으나 시각·시간대 미표기라 추가하지 않음(이미 경과).
+- IEDM 2028(2028-12-02~06, Hilton SF) 공지 확인했으나 IEDM 2027이 아직 1년 뒤라 추가 보류.
+- ICOS 2027(403), SEMICON Korea·MRS Spring/Fall 2027(403), VLSI(503), NANO Korea, ISPSD 개최일·EDTM/KCS 개최지는 공식 확인 못 해 기존 값 유지.
+
 ## 2026-11-22 — 주간 업데이트 (변경 2건)
 **값 변경**
 - **ISPSD 2027** — 논문 마감 12/16의 시간대를 공식 사이트 표기 "UTC−0600"에 맞춰 정정: `2026-12-16T15:59:00Z`(타이베이 가정) → **`2026-12-17T05:59:00Z`**(12/16 23:59 UTC-6, 시각 미표기라 `timeUnknown`). 출처: https://www.ispsd2027.com
