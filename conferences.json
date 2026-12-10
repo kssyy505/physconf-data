@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2026-12-06",
-  "updatedAt": "2026-12-06T12:00:00+09:00",
+  "version": "2026-12-10",
+  "updatedAt": "2026-12-10T11:51:08+09:00",
   "categories": [
     {
       "id": "DEV",
@@ -475,13 +475,13 @@
         },
         {
           "type": "registration",
-          "label": "조기등록",
-          "at": "2026-12-07T14:59:00Z",
+          "label": "저자·조기등록",
+          "at": "2026-12-14T14:59:00Z",
           "tz": "KST",
           "timeUnknown": true
         }
       ],
-      "pendingNote": "공식 사이트(event.theise.org) 기준 논문 마감 11/10 (기존 11/1에서 변경, 2026-11-01 확인), 채택 통보 11/16, 조기등록 12/7 (시간대 미표기, KST 가정). 개최일 1/11→1/10 시작으로 정정.",
+      "pendingNote": "공식 사이트 기준(2026-12-10 브라우저 확인): 논문 마감 11/10, 채택 통보 11/17, 카메라레디 11/30, 저자·조기등록 12/14 (기존 12/7에서 정정). 시간대 미표기라 KST 23:59 가정.",
       "description": "반도체공학회 주관 국제학술대회.",
       "descriptionEn": "International conference hosted by a Korean semiconductor engineering society.",
       "verified": "primary",
@@ -489,13 +489,9 @@
         {
           "title": "ICOS 2027 공식 홈페이지",
           "url": "https://event.theise.org/icos/"
-        },
-        {
-          "title": "semihub.io 반도체 학회 일정",
-          "url": "https://semihub.io/"
         }
       ],
-      "lastChecked": "2026-11-01"
+      "lastChecked": "2026-12-10"
     },
     {
       "id": "semiconkorea2027",
@@ -525,7 +521,7 @@
           "timeUnknown": true
         }
       ],
-      "pendingNote": "Autonomous Manufacturing·Cybersecurity Forum 초록은 2026-10-30 마감. 발표자료 마감 2027-01-31.",
+      "pendingNote": "Autonomous Manufacturing·Cybersecurity Forum 초록은 2026-10-30 마감. 저자 통보 2026-11-06(수정 공지), 발표자료 마감 2027-01-31. 마감 시각·시간대 미표기(KST 가정). 2026-12-10 브라우저 확인.",
       "description": "반도체 장비·소재 산업 전시회와 컨퍼런스.",
       "descriptionEn": "Semiconductor industry exhibition and conference.",
       "verified": "primary",
@@ -535,7 +531,7 @@
           "url": "https://semiconkorea.org/en/call-presentations"
         }
       ],
-      "lastChecked": "2026-10-19"
+      "lastChecked": "2026-12-10"
     },
     {
       "id": "mrsspring2027",
@@ -692,17 +688,21 @@
       "lng": 126.745,
       "website": "https://www.nanokorea.or.kr",
       "deadlines": [],
-      "pendingNote": "심포지엄 초록 마감 미발표.",
+      "pendingNote": "개최일·장소는 공식 사이트에서 확인(2026-12-10). 2027 심포지엄 사이트(nanokorea-conference.or.kr)는 아직 미개설 — 초록 마감 미발표.",
       "description": "나노기술 전시회 및 심포지엄.",
       "descriptionEn": "Nanotechnology exhibition and symposium.",
-      "verified": "secondary",
+      "verified": "primary",
       "sources": [
+        {
+          "title": "NANO KOREA 2027 공식 소개 페이지",
+          "url": "https://www.nanokorea.or.kr/intro/intro.php"
+        },
         {
           "title": "IVAM: NANO KOREA 2027",
           "url": "https://www.ivam.de/events/nano-korea-2027?lang=en"
         }
       ],
-      "lastChecked": "2026-10-19"
+      "lastChecked": "2026-12-10"
     },
     {
       "id": "apsgps2027",

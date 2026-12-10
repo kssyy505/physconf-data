@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""conferences.json 스키마 검사. 커밋 전에 반드시 실행: python3 scripts/validate.py
+"""conferences.json 및 status.json(있으면) 스키마 검사. 커밋 전에 반드시 실행: python3 scripts/validate.py
 오류가 하나라도 있으면 exit 1 (앱이 깨진 데이터를 받지 않도록)."""
-import json, re, sys
-from datetime import datetime, date
+import json, os, re, sys
+from datetime import datetime, date, timezone, timedelta
 
 PATH = sys.argv[1] if len(sys.argv) > 1 else 'conferences.json'
 CATS = {'DEV', 'CIR', 'MAT', 'PHY', 'QNT', 'NEU', 'OPT', 'IND'}
 DL_TYPES = {'abstract', 'paper', 'latenews', 'poster', 'registration'}
 YMD = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 ISO_UTC = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$')
+ISO_KST = re.compile(r'^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00$')
 
 errors, warnings = [], []
 def err(cid, msg): errors.append(f'[{cid}] {msg}')
@@ -22,6 +23,21 @@ except Exception as e:
 for k in ('schema', 'version', 'updatedAt', 'conferences'):
     if k not in doc: errors.append(f'최상위 필드 누락: {k}')
 if not YMD.match(str(doc.get('version', ''))): errors.append('version은 YYYY-MM-DD 형식이어야 함')
+upd = str(doc.get('updatedAt', ''))
+if 'updatedAt' in doc:
+    if not ISO_KST.match(upd): errors.append(f'updatedAt은 KST ISO(+09:00) 형식이어야 함: {upd}')
+    elif upd[:10] != doc.get('version'): errors.append(f'updatedAt 날짜({upd[:10]})가 version({doc.get("version")})과 다름 — 둘 다 실행일(KST)이어야 함')
+    else:
+        try:
+            _u = datetime.fromisoformat(upd)
+            if _u > datetime.now(timezone(timedelta(hours=9))) + timedelta(minutes=10):
+                warnings.append(f'updatedAt이 현재 시각보다 미래: {upd}')
+        except ValueError:
+            errors.append(f'updatedAt이 실제로 존재하지 않는 날짜/시각: {upd}')
+try:
+    date.fromisoformat(str(doc.get('version', '')))
+except ValueError:
+    errors.append(f'version이 실제로 존재하지 않는 날짜: {doc.get("version")}')
 
 confs = doc.get('conferences', [])
 if not isinstance(confs, list) or len(confs) < 10:
@@ -65,6 +81,39 @@ for c in confs:
         if not d.get('tz'): err(cid, 'deadline tz(공지 기준 시간대) 누락')
     lc = c.get('lastChecked')
     if lc is not None and not (isinstance(lc, str) and YMD.match(lc)): err(cid, 'lastChecked는 YYYY-MM-DD')
+    elif lc is not None and YMD.match(str(doc.get('version', ''))) and lc > doc['version']: warn(cid, f'lastChecked({lc})가 version({doc["version"]})보다 늦음')
+
+# ---- status.json ----
+STATUS = os.path.join(os.path.dirname(os.path.abspath(PATH)), 'status.json')
+if os.path.exists(STATUS):
+    def serr(msg): errors.append(f'[status.json] {msg}')
+    try:
+        st = json.load(open(STATUS, encoding='utf-8'))
+    except Exception as e:
+        st = None; serr(f'JSON 파싱 실패: {e}')
+    if st is not None:
+        if not isinstance(st, dict): serr('최상위는 객체여야 함')
+        else:
+            if st.get('schema') != 1: serr('schema는 1이어야 함')
+            for sec, bad in (('cloud', 'blocked'), ('browser', 'failed')):
+                o = st.get(sec)
+                if not isinstance(o, dict): serr(f'{sec}는 객체여야 함'); continue
+                lr = o.get('lastRun')
+                if lr is not None and not (isinstance(lr, str) and ISO_KST.match(lr)): serr(f'{sec}.lastRun은 null 또는 KST ISO(+09:00): {lr}')
+                elif lr is not None:
+                    try: datetime.fromisoformat(lr)
+                    except ValueError: serr(f'{sec}.lastRun이 실제로 존재하지 않는 시각: {lr}')
+                for k in ('checked', 'changed'):
+                    v = o.get(k)
+                    if not isinstance(v, list): serr(f'{sec}.{k}는 배열'); continue
+                    for i in v:
+                        if not isinstance(i, str) or i not in ids: serr(f'{sec}.{k}에 conferences.json에 없는 id: {i}')
+                v = o.get(bad)
+                if not isinstance(v, list): serr(f'{sec}.{bad}는 배열'); continue
+                for it in v:
+                    if not isinstance(it, dict) or not all(isinstance(it.get(f), str) and it.get(f) for f in ('id', 'url', 'reason')):
+                        serr(f'{sec}.{bad} 항목은 id/url/reason 문자열 필요: {it}')
+                    elif it['id'] not in ids: serr(f'{sec}.{bad}에 conferences.json에 없는 id: {it["id"]}')
 
 for w in warnings: print('경고', w)
 for e in errors: print('오류', e)

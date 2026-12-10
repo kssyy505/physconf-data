@@ -1,5 +1,18 @@
 # 변경 내역
 
+## 2026-12-10 — 브라우저 확인 (변경 3건)
+클라우드 접속이 차단(403)되던 사이트를 사용자 PC의 내장 브라우저로 확인.
+- **ICOS 2027** — 저자·조기등록 마감 2026-12-07 → **2026-12-14** 정정(시간대 미표기, KST 가정). 채택 통보 11/17, 카메라레디 11/30 기록. 출처: https://event.theise.org/icos/
+- **NANO KOREA 2027** — 개최일 2027-07-07~09, KINTEX 제1전시장을 공식 사이트에서 확인해 verified를 primary로 변경. 2027 심포지엄 사이트는 미개설(초록 마감 미발표). 출처: https://www.nanokorea.or.kr/intro/intro.php
+- **SEMICON Korea 2027** — 일정·장소·초록 마감 일치 확인. 저자 통보 2026-11-06(수정) 기록. 출처: https://semiconkorea.org/en/call-presentations
+- **MRS Spring 2027 / Fall 2026 / Fall 2027** — mrs.org가 HTTP 520 오류로 열리지 않아 확인 못 함(기존 값 유지).
+
+## 2026-12-10 — 자동 업데이트 구조 개선
+- `status.json` 추가: 매 실행(클라우드·브라우저)마다 확인한 id, 변경된 id, 접속 차단/실패 사이트를 기록
+- 브라우저 확인 실행 추가: 클라우드에서 403/503으로 막히는 공식 사이트와 28일 넘게 미확인인 항목을 사용자 PC 브라우저로 확인
+- KST 날짜 규칙 수정: `version`/`updatedAt`/`lastChecked`는 KST 기준, 시각은 `TZ=Asia/Seoul date -Iseconds`로 취득 (2026-12-06 → 2026-12-07 정정, 실제 커밋 시각 2026-12-07T08:59:20+09:00)
+- 변경 없는 주에도 `status.json`을 커밋해 실행 기록을 남김, `scripts/validate.py`가 status.json과 updatedAt/version 일치까지 검사
+
 ## 2026-12-06 — 주간 업데이트 (변경 2건)
 **새 회차**
 - **SSDM 2027** — 신규 추가: 2027-09-07~10, Grand Cube Osaka(일본). 논문 마감은 CFP PDF에서 확인하지 못해 미기재. 출처: https://ssdm.jp/ , https://ssdm.jp/docs/SSDM2027_CFP.pdf
