@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "2026-12-21",
-  "updatedAt": "2026-12-21T11:48:50+09:00",
+  "updatedAt": "2026-12-21T13:09:33+09:00",
   "categories": [
     {
       "id": "DEV",
@@ -1148,6 +1148,319 @@
         {
           "title": "DRC 공식 사이트",
           "url": "https://deviceresearchconference.org"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "kvswinter2027",
+      "series": "kvswinter",
+      "short": "KVS Winter 2027",
+      "name": "The 72nd Winter Annual Conference of the Korean Vacuum Society",
+      "nameKo": "한국진공학회 제72회 동계정기학술대회",
+      "edition": 2027,
+      "categories": [
+        "MAT",
+        "DEV"
+      ],
+      "region": "KR",
+      "start": "2027-01-17",
+      "end": "2027-01-20",
+      "city": "홍천",
+      "venue": "비발디파크",
+      "country": "Korea",
+      "lat": 37.6466,
+      "lng": 127.6826,
+      "website": "https://www.kvs.or.kr",
+      "deadlines": [
+        {
+          "type": "abstract",
+          "at": "2026-12-20T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "초록 마감(연장)"
+        },
+        {
+          "type": "registration",
+          "at": "2026-12-20T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "사전등록 마감"
+        }
+      ],
+      "pendingNote": "초록 마감은 11/29→12/7→12/20(일 자정)으로 연장 공지. 사전등록 마감 2026-12-20. 2026-12-21 브라우저 확인.",
+      "description": "진공·표면·박막·반도체·플라즈마 분야 국내 정기학술대회(동계).",
+      "descriptionEn": "Korean Vacuum Society winter conference: vacuum, surfaces, thin films, semiconductors, plasma.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "한국진공학회 제72회 동계정기학술대회 안내",
+          "url": "https://www.kvs.or.kr/board/list.html?code=notice&num=1610"
+        },
+        {
+          "title": "KVS 학술대회 개최 현황",
+          "url": "https://www.kvs.or.kr/sub03/list_new.html"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "kieemesummer2027",
+      "series": "kieemesummer",
+      "short": "KIEEME Summer 2027",
+      "name": "2027 KIEEME Summer Conference",
+      "nameKo": "2027 한국전기전자재료학회 하계학술대회",
+      "edition": 2027,
+      "categories": [
+        "DEV",
+        "MAT"
+      ],
+      "region": "KR",
+      "start": "2027-06-23",
+      "end": "2027-06-25",
+      "city": "강릉",
+      "venue": "강릉컨벤션센터",
+      "country": "Korea",
+      "lat": 37.7738,
+      "lng": 128.9045,
+      "website": "https://www.kieeme.or.kr/html/?pmode=summer",
+      "deadlines": [],
+      "pendingNote": "초록·등록 마감 미발표.",
+      "description": "전기전자재료·반도체 소자 분야 국내 학술대회(하계).",
+      "descriptionEn": "Korean Institute of Electrical and Electronic Material Engineers summer conference.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "2027 한국전기전자재료학회 하계학술대회",
+          "url": "https://www.kieeme.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=370"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "icae2027",
+      "series": "icae",
+      "short": "ICAE 2027",
+      "name": "The 9th International Conference on Advanced Electromaterials",
+      "nameKo": "ICAE 2027 (한국전기전자재료학회 국제학술대회)",
+      "edition": 2027,
+      "categories": [
+        "MAT",
+        "DEV"
+      ],
+      "region": "KR",
+      "start": "2027-10-12",
+      "end": "2027-10-15",
+      "city": "부산",
+      "venue": "BEXCO",
+      "country": "Korea",
+      "lat": 35.169,
+      "lng": 129.1361,
+      "website": "https://www.icae.kr/",
+      "deadlines": [
+        {
+          "type": "abstract",
+          "at": "2027-03-31T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true
+        },
+        {
+          "type": "registration",
+          "at": "2027-06-30T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "저자·얼리 등록"
+        }
+      ],
+      "pendingNote": "마감 시각·시간대 미표기(KST 23:59 가정). 격년 개최.",
+      "description": "전자재료 국제학술대회. 2027년 처음으로 부산 BEXCO 개최.",
+      "descriptionEn": "International Conference on Advanced Electromaterials, organized by KIEEME; first held in Busan in 2027.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "ICAE 2027 official site",
+          "url": "https://www.icae.kr/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "itccscc2027",
+      "series": "itccscc",
+      "short": "ITC-CSCC 2027",
+      "name": "The 42nd International Technical Conference on Circuits/Systems, Computers and Communications",
+      "nameKo": "ITC-CSCC 2027",
+      "edition": 2027,
+      "categories": [
+        "CIR"
+      ],
+      "region": "KR",
+      "start": "2027-07-06",
+      "end": "2027-07-09",
+      "city": "부산",
+      "venue": "파라다이스 호텔 부산",
+      "country": "Korea",
+      "lat": 35.1604,
+      "lng": 129.1636,
+      "website": "https://www.itc-cscc2027.org/",
+      "deadlines": [
+        {
+          "type": "paper",
+          "at": "2027-03-31T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "Full paper"
+        }
+      ],
+      "pendingNote": "마감 시각·시간대 미표기(KST 23:59 가정). 카메라레디 2027-05-31.",
+      "description": "대한전자공학회(IEIE)·IEICE·ECTI 공동 회로·시스템·통신 국제학술대회.",
+      "descriptionEn": "Circuits/systems, computers and communications conference co-organized by IEIE, IEICE and ECTI.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "ITC-CSCC 2027 official site",
+          "url": "https://www.itc-cscc2027.org/"
+        },
+        {
+          "title": "대한전자공학회 학술행사",
+          "url": "https://www.theieie.org/"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "imid2027",
+      "series": "imid",
+      "short": "IMID 2027",
+      "name": "The 27th International Meeting on Information Display",
+      "nameKo": "IMID 2027 (한국정보디스플레이학회)",
+      "edition": 2027,
+      "categories": [
+        "OPT",
+        "DEV",
+        "MAT"
+      ],
+      "region": "KR",
+      "start": "2027-08-24",
+      "end": "2027-08-27",
+      "city": "부산",
+      "venue": "BEXCO",
+      "country": "Korea",
+      "lat": 35.169,
+      "lng": 129.1361,
+      "website": "https://www.imid.or.kr/2027/index.asp",
+      "deadlines": [
+        {
+          "type": "paper",
+          "at": "2027-03-31T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true
+        },
+        {
+          "type": "latenews",
+          "at": "2027-06-27T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true
+        },
+        {
+          "type": "registration",
+          "at": "2027-07-31T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "사전등록"
+        }
+      ],
+      "pendingNote": "마감 시각·시간대 미표기(KST 23:59 가정).",
+      "description": "한국정보디스플레이학회(KIDS) 주관 디스플레이 국제학술대회.",
+      "descriptionEn": "International display meeting organized by the Korean Information Display Society.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "IMID 2027 official site",
+          "url": "https://www.imid.or.kr/2027/index.asp"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "oskwinter2027",
+      "series": "oskwinter",
+      "short": "OSK Winter 2027",
+      "name": "2027 Winter Annual Meeting of the Optical Society of Korea (OptoWin 2027)",
+      "nameKo": "한국광학회 제38회 정기총회 및 2027년도 동계학술발표회",
+      "edition": 2027,
+      "categories": [
+        "OPT"
+      ],
+      "region": "KR",
+      "start": "2027-02-16",
+      "end": "2027-02-19",
+      "city": "부산",
+      "venue": "BEXCO 컨벤션홀",
+      "country": "Korea",
+      "lat": 35.169,
+      "lng": 129.1361,
+      "website": "https://www.osk.or.kr/conference/event/index.php?cfrid=150",
+      "deadlines": [
+        {
+          "type": "abstract",
+          "at": "2026-12-20T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true
+        },
+        {
+          "type": "registration",
+          "at": "2027-01-25T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true,
+          "label": "온라인 사전등록"
+        }
+      ],
+      "pendingNote": "마감 시각 미표기(KST 23:59 가정).",
+      "description": "한국광학회 동계 정기학술발표회.",
+      "descriptionEn": "Optical Society of Korea winter meeting.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "한국광학회 Upcoming Events",
+          "url": "https://www.osk.or.kr/"
+        },
+        {
+          "title": "2027 동계학술발표회 행사 페이지",
+          "url": "https://www.osk.or.kr/conference/event/index.php?cfrid=150"
+        }
+      ],
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "qisk2027",
+      "series": "qisk",
+      "short": "QISK 2027",
+      "name": "The 4th Annual Conference of the Korea Quantum Information Society",
+      "nameKo": "2027 제4회 한국양자정보학회 정기학술대회 및 정기총회",
+      "edition": 2027,
+      "categories": [
+        "QNT",
+        "PHY"
+      ],
+      "region": "KR",
+      "start": "2027-02-01",
+      "end": "2027-02-03",
+      "city": "강릉",
+      "venue": "강릉컨벤션센터",
+      "country": "Korea",
+      "lat": 37.7738,
+      "lng": 128.9045,
+      "website": "https://www.qisk.or.kr/content/conferences/pre_greeting.php?id=59",
+      "deadlines": [],
+      "pendingNote": "초록·등록 마감은 공지에 없음(학회 홈페이지 미확인).",
+      "description": "한국양자정보학회 정기학술대회.",
+      "descriptionEn": "Korea Quantum Information Society annual conference.",
+      "verified": "primary",
+      "sources": [
+        {
+          "title": "[한국양자정보학회] 2027 제4회 정기학술대회 개최 안내 (한국광학회 사무국 게시)",
+          "url": "https://www.osk.or.kr/content/community/post_view.php?bt=12&post_id=4007"
         }
       ],
       "lastChecked": "2026-12-21"

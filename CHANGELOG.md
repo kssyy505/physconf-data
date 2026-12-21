@@ -1,5 +1,17 @@
 # 변경 내역
 
+## 2026-12-21 — 국내 학회 7건 추가 (사용자 요청)
+반도체·물리 중심 국내 개최 학회 확대. 모두 공식 사이트에서 확인(내장 브라우저·WebFetch).
+- **KVS Winter 2027** (한국진공학회 제72회 동계) — 2027-01-17~20, 홍천 비발디파크. 초록·사전등록 마감 2026-12-20(연장, 종료). 출처: https://www.kvs.or.kr/board/list.html?code=notice&num=1610
+- **QISK 2027** (한국양자정보학회 제4회 정기학술대회) — 2027-02-01~03, 강릉컨벤션센터. 마감 미표기. 출처: https://www.osk.or.kr/content/community/post_view.php?bt=12&post_id=4007
+- **OSK Winter 2027** (한국광학회 동계) — 2027-02-16~19, 부산 BEXCO. 초록 2026-12-20(종료), 사전등록 2027-01-25. 출처: https://www.osk.or.kr/
+- **KIEEME Summer 2027** (한국전기전자재료학회 하계) — 2027-06-23~25, 강릉컨벤션센터. 마감 미발표. 출처: https://www.kieeme.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=370
+- **ITC-CSCC 2027** (IEIE 공동주관) — 2027-07-06~09, 파라다이스 호텔 부산. Full paper 2027-03-31. 출처: https://www.itc-cscc2027.org/
+- **IMID 2027** (한국정보디스플레이학회) — 2027-08-24~27, 부산 BEXCO. 논문 2027-03-31, Late-news 06-27, 사전등록 07-31. 출처: https://www.imid.or.kr/2027/index.asp
+- **ICAE 2027** (한국전기전자재료학회 국제) — 2027-10-12~15, 부산 BEXCO. 초록 2027-03-31, 저자·얼리 등록 06-30. 출처: https://www.icae.kr/
+
+다음 회차 미발표 시리즈(진공 하계, 반도체공학회 하계, 재료학회 춘·추계 등)는 `WATCHLIST.md`에 등록.
+
 ## 2026-12-21 — 브라우저 확인 (변경 1건)
 클라우드에서 차단된 사이트를 사용자 PC의 내장 브라우저로 확인.
 - **SEMICON Korea 2027** — 참관객 사전등록 마감 **2027-02-05** 추가(기간 2026-12-02~2027-02-05, 시각 미표기·KST 가정). 포럼 통보 11/20 기록. 출처: https://semiconkorea.org/en/about/register , https://semiconkorea.org/en/call-presentations

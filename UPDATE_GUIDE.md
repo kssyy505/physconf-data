@@ -45,6 +45,7 @@ TZ=Asia/Seoul date -Iseconds    # 예: 2026-12-07T08:59:20+09:00
    - **다음 회차 추가:** 회차가 종료됐거나 6개월 이내로 다가왔는데 다음 회차가 목록에 없으면, 다음 회차 공지를 찾아본다. 공지가 있으면 새 항목을 추가한다 (`id = series + 연도`, 예: `iedm2027`).
      공지가 없으면 추가하지 않는다.
    - 확인한 항목은 `lastChecked`를 오늘 날짜(KST, `YYYY-MM-DD`)로 바꾸고 id를 `cloud.checked`에 넣는다. 데이터가 바뀐 항목은 `cloud.changed`에도 넣는다.
+   - **국내 학회 사이트 접근 팁:** 국내 학회 사이트(kvs.or.kr, kieeme.or.kr, theieie.org, theise.org, mrs-k.or.kr, imid.or.kr, osk.or.kr 등)는 검색 결과에 주소가 나오지 않으면 WebFetch가 거부될 수 있다. 먼저 `site:도메인 학술대회 2027`처럼 검색해 주소를 노출시킨 뒤 가져온다. 그래도 못 열면 `cloud.blocked`에 `reason: "allowlist"`로 기록한다(브라우저 확인 대상).
    - **공식 사이트가 403/503/타임아웃이면 조용히 건너뛰지 않는다.** `cloud.blocked`에 `{id, series, url, reason}`(예: `"HTTP 403"`)을 기록한다. 그 항목의 `lastChecked`는 바꾸지 않는다. (2차 출처로 일부 정보를 확인했더라도 `lastChecked`는 그대로.)
 3. **오래된 회차 정리:** 종료일(`end`)이 90일 넘게 지났고, 같은 시리즈의 더 최신 회차가 목록에 있으면 그 오래된 항목을 삭제한다. 최신 회차가 없으면 남겨둔다 (시리즈가 앱에서 사라지지 않도록).
 4. **새 시리즈는 임의로 추가하지 않는다.** 단, 이 저장소의 `WATCHLIST.md`에 사용자가 적어둔 학회가 있으면 조사해서 추가한다.
