@@ -1,9 +1,8 @@
 {
   "schema": 1,
   "cloud": {
-    "lastRun": "2026-12-07T08:59:20+09:00",
+    "lastRun": "2026-12-21T11:30:51+09:00",
     "checked": [
-      "iedm2026",
       "iedm2027",
       "isscc2027",
       "vlsi2027",
@@ -13,6 +12,7 @@
       "ispsd2027",
       "spieal2027",
       "kcs2027",
+      "icos2027",
       "emrs2027",
       "apsgps2027",
       "kpsfall2026",
@@ -22,52 +22,45 @@
       "aicas2027",
       "cleo2027",
       "pw2027",
-      "icps2026",
-      "ssdm2026",
       "ssdm2027",
-      "drc2026",
-      "imw2027"
+      "imw2027",
+      "drc2027"
     ],
     "changed": [
-      "ssdm2027",
-      "spieal2027"
+      "ispsd2027",
+      "qip2027",
+      "drc2027"
     ],
     "blocked": [
       {
         "id": "semiconkorea2027",
         "series": "semiconkorea",
         "url": "https://semiconkorea.org/en/call-presentations",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
+        "reason": "HTTP 403"
       },
       {
         "id": "mrsspring2027",
         "series": "mrsspring",
-        "url": "https://www.mrs.org",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
+        "url": "https://www.mrs.org/meetings-events/annual-meetings/2027-mrs-spring-meeting-exhibit/call-for-abstracts",
+        "reason": "HTTP 403"
       },
       {
         "id": "mrsfall2026",
         "series": "mrsfall",
         "url": "https://www.mrs.org",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
+        "reason": "HTTP 403"
       },
       {
         "id": "mrsfall2027",
         "series": "mrsfall",
         "url": "https://www.mrs.org",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
-      },
-      {
-        "id": "icos2027",
-        "series": "icos",
-        "url": "https://event.theise.org/icos/",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
+        "reason": "HTTP 403"
       },
       {
         "id": "nanokorea2027",
         "series": "nanokorea",
-        "url": "https://www.nanokorea.or.kr",
-        "reason": "HTTP 403 (클라우드 접속 차단)"
+        "url": "https://www.nanokorea.or.kr/intro/intro.php",
+        "reason": "본문 없는 빈 페이지 (확인 불가)"
       }
     ]
   },
