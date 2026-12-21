@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "2026-12-21",
-  "updatedAt": "2026-12-21T11:30:51+09:00",
+  "updatedAt": "2026-12-21T11:48:50+09:00",
   "categories": [
     {
       "id": "DEV",
@@ -519,9 +519,16 @@
           "at": "2026-10-18T14:59:00Z",
           "tz": "KST",
           "timeUnknown": true
+        },
+        {
+          "type": "registration",
+          "label": "참관 사전등록",
+          "at": "2027-02-05T14:59:00Z",
+          "tz": "KST",
+          "timeUnknown": true
         }
       ],
-      "pendingNote": "Autonomous Manufacturing·Cybersecurity Forum 초록은 2026-10-30 마감. 저자 통보 2026-11-06(수정 공지), 발표자료 마감 2027-01-31. 마감 시각·시간대 미표기(KST 가정). 2026-12-10 브라우저 확인.",
+      "pendingNote": "Autonomous Manufacturing·Cybersecurity Forum 초록은 2026-10-30 마감(통보 11/20). 저자 통보 2026-11-06(수정 공지), 발표자료 마감 2027-01-31. 참관객 사전등록 2026-12-02~2027-02-05(무료 전시장 입장, 현장 등록 3만원). 컨퍼런스 얼리버드 마감일은 미표기. 마감 시각·시간대 미표기(KST 23:59 가정). 2026-12-21 브라우저 확인.",
       "description": "반도체 장비·소재 산업 전시회와 컨퍼런스.",
       "descriptionEn": "Semiconductor industry exhibition and conference.",
       "verified": "primary",
@@ -529,9 +536,13 @@
         {
           "title": "SEMICON Korea Call for Presentations",
           "url": "https://semiconkorea.org/en/call-presentations"
+        },
+        {
+          "title": "SEMICON Korea 2027 Registration",
+          "url": "https://semiconkorea.org/en/about/register"
         }
       ],
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-21"
     },
     {
       "id": "mrsspring2027",
@@ -688,7 +699,7 @@
       "lng": 126.745,
       "website": "https://www.nanokorea.or.kr",
       "deadlines": [],
-      "pendingNote": "개최일·장소는 공식 사이트에서 확인(2026-12-10). 2027 심포지엄 사이트(nanokorea-conference.or.kr)는 아직 미개설 — 초록 마감 미발표.",
+      "pendingNote": "개최일·장소는 공식 사이트에서 확인(2026-12-21). 2027 심포지엄 사이트(nanokorea-conference.or.kr)는 아직 미개설 — 초록 마감 미발표.",
       "description": "나노기술 전시회 및 심포지엄.",
       "descriptionEn": "Nanotechnology exhibition and symposium.",
       "verified": "primary",
@@ -702,7 +713,7 @@
           "url": "https://www.ivam.de/events/nano-korea-2027?lang=en"
         }
       ],
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-21"
     },
     {
       "id": "apsgps2027",

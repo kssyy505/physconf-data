@@ -1,5 +1,11 @@
 # 변경 내역
 
+## 2026-12-21 — 브라우저 확인 (변경 1건)
+클라우드에서 차단된 사이트를 사용자 PC의 내장 브라우저로 확인.
+- **SEMICON Korea 2027** — 참관객 사전등록 마감 **2027-02-05** 추가(기간 2026-12-02~2027-02-05, 시각 미표기·KST 가정). 포럼 통보 11/20 기록. 출처: https://semiconkorea.org/en/about/register , https://semiconkorea.org/en/call-presentations
+- **NANO KOREA 2027** — 개최일·장소 일치 재확인. 2027 심포지엄 사이트 아직 미개설(초록 마감 미발표). 출처: https://www.nanokorea.or.kr/intro/intro.php
+- **MRS Spring 2027 / Fall 2026 / Fall 2027** — mrs.org가 브라우저에서도 HTTP 520(서버 오류)으로 열리지 않아 확인 못 함(기존 값 유지).
+
 ## 2026-12-21 — 주간 업데이트 (변경 3건)
 **새 회차**
 - **DRC 2027** — 신규 추가: 2027-06-20~23, Minneapolis(University of Minnesota). 초록 마감 미발표. 출처: https://deviceresearchconference.org
